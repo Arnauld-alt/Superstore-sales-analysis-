@@ -1,6 +1,6 @@
 -- ================================================
 -- Superstore Sales Analysis
--- Lesson 1: SELECT, WHERE, ORDER BY
+-- Part 1: SELECT, WHERE, ORDER BY
 -- Finding: High discounts destroy profit margins
 -- ================================================
 
